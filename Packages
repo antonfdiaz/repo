@@ -149,6 +149,20 @@ Filename: debs/com.t0nchi7.newios_1.1.0-1+debug_iphoneos-arm.deb
 Size: 2057566
 MD5sum: 75eddcd0ea30e1bf42b59c92c81c401f
 
+Package: com.t0nchi7.newios
+Name: NewiOS
+Depends: com.artikus.neonboard | com.spark.snowboard
+Description: iOS 18 theme for older devices!
+Maintainer: t0nchi7
+Author: t0nchi7
+Section: Themes
+Architecture: iphoneos-arm
+Version: 1.2.0
+Installed-Size: 2612
+Filename: debs/com.t0nchi7.newios_1.2.0_iphoneos-arm.deb
+Size: 2051564
+MD5sum: c1ec7b8f9a1cc94ab3b64f91b22e7ed2
+
 Package: com.t0nchi7.olddockenabler
 Name: OldDockEnabler
 Description: Enables the SBUseOldDock hidden key on iOS 2-3.
