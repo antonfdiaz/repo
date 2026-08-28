@@ -7,5 +7,5 @@ Architectures: iphoneos-arm
 Components: main
 Description: cydia repo for my cool tweaks.
 MD5Sum:
- da0104c0dfcc40776a080bbc8048bcc6 6615 Packages
- a80466c01ea509f7875c407bae58d436 2063 Packages.bz2
+ 61e4f4674aab6e31a70e87bdacea6c81 6708 Packages
+ ce8f74e758da9da6208ee542b932dab0 2119 Packages.bz2
