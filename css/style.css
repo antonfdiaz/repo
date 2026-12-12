@@ -28,16 +28,8 @@ body {
   margin-top:0;
   margin-bottom:0
 }
-@media (min-width:708px) {
-  #content {
-    width:708px;
-    margin:0 auto
-  }
-}
-@media (min-width:964px) {
-  #content {
-    width:964px
-  }
+#content {
+  width:100%
 }
 body>p,h2,header .date,p[class="footer"] {
   margin:15px;
